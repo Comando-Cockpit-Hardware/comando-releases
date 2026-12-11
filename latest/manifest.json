@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.11.15-0717",
-  "commit": "754c950",
-  "published": "2026-11-15T10:17:13+00:00",
-  "notes": "Fix residual MSFS heading and altitude encoder movement after stopping.",
+  "release": "v2026.12.11-1708",
+  "commit": "9fe440d",
+  "published": "2026-12-11T20:17:06+00:00",
+  "notes": "Plugin 0.5.0: buttons and encoders follow the Zibo/LevelUp 737 and ToLiss Airbus autopilots; installer 1.2.14 keeps the Comando AP1 profile filled after Setup.",
   "installer": {
-    "version": "1.2.13",
-    "page": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/tag/v2026.11.15-0616"
+    "version": "1.2.14",
+    "page": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/tag/v2026.12.11-1708"
   },
   "xplane_plugin": {
-    "version": "0.4.0",
+    "version": "0.5.0",
     "windows": {
-      "url": "https://github.com/BernardoAbaurre/comando-releases/releases/download/v2026.10.28-1750/comando-xplane-plugin-0.4.0-windows.zip",
-      "sha256": "b333c65cbdddb47301e1846be193132f56aa6cff5e7012c7b673148a169211d8",
-      "size": 26253
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.11-1708/comando-xplane-plugin-0.5.0-windows.zip",
+      "sha256": "5401a03b5df776f8817fdacb335e447fc85c8808f931bfa42a78a6244f9ca6ad",
+      "size": 28780
     },
     "macos": {
-      "url": "https://github.com/BernardoAbaurre/comando-releases/releases/download/v2026.10.28-1750/comando-xplane-plugin-0.4.0-macos.zip",
-      "sha256": "5cd49e5a98cdec2985b4d926f13ee9c6e78417f38aea593d16301c24b602bb99",
-      "size": 17203
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.11-1708/comando-xplane-plugin-0.5.0-macos.zip",
+      "sha256": "ca3ab6791ab343cbd389b569b14b5f8099d21be815524c3c93bfba54d8a8d862",
+      "size": 23843
     }
   },
   "msfs_module": {
