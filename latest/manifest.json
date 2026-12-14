@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.12.11-1708",
-  "commit": "9fe440d",
-  "published": "2026-12-11T20:17:06+00:00",
-  "notes": "Plugin 0.5.0: buttons and encoders follow the Zibo/LevelUp 737 and ToLiss Airbus autopilots; installer 1.2.14 keeps the Comando AP1 profile filled after Setup.",
+  "release": "v2026.12.14-2347",
+  "commit": "e1ac4cd",
+  "published": "2026-12-14T23:48:06+00:00",
+  "notes": "release: X-Plane plugin 0.5.1",
   "installer": {
     "version": "1.2.14",
     "page": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/tag/v2026.12.11-1708"
   },
   "xplane_plugin": {
-    "version": "0.5.0",
+    "version": "0.5.1",
     "windows": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.11-1708/comando-xplane-plugin-0.5.0-windows.zip",
-      "sha256": "5401a03b5df776f8817fdacb335e447fc85c8808f931bfa42a78a6244f9ca6ad",
-      "size": 28780
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.14-2347/comando-xplane-plugin-0.5.1-windows.zip",
+      "sha256": "f870a0f28bbd1eb84c71b76f6a6acd878e77ccd508f0d8c67e30f5115d6d4bfd",
+      "size": 27630
     },
     "macos": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.11-1708/comando-xplane-plugin-0.5.0-macos.zip",
-      "sha256": "ca3ab6791ab343cbd389b569b14b5f8099d21be815524c3c93bfba54d8a8d862",
-      "size": 23843
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.14-2347/comando-xplane-plugin-0.5.1-macos.zip",
+      "sha256": "76d16ff19690a5c32fbc89e885f360e645316ac2c4b8d54c6bf5e9ffa520d343",
+      "size": 24079
     }
   },
   "msfs_module": {
