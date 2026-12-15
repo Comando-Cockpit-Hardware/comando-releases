@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.12.15-0022-macos",
+  "release": "v2026.12.15-0026-windows",
   "commit": "e2c87cb",
-  "published": "2026-12-15T00:22:38+00:00",
+  "published": "2026-12-15T00:26:56+00:00",
   "notes": "release: installer 1.2.15",
   "installer": {
     "version": "1.2.15",
