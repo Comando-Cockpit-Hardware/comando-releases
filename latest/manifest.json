@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.12.16-0336-windows",
+  "release": "v2026.12.16-0338-macos",
   "commit": "402b5dc",
-  "published": "2026-12-16T03:38:23+00:00",
+  "published": "2026-12-16T03:39:01+00:00",
   "notes": "Docs: HID layout 2 (ADR-0011 amendment) and the MSFS module status",
   "installer": {
     "version": "1.2.16",
@@ -17,9 +17,9 @@
       "size": 27680
     },
     "macos": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.14-2347/comando-xplane-plugin-0.5.1-macos.zip",
-      "sha256": "76d16ff19690a5c32fbc89e885f360e645316ac2c4b8d54c6bf5e9ffa520d343",
-      "size": 24079
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.16-0338-macos/comando-xplane-plugin-0.5.2-macos.zip",
+      "sha256": "2912c8671fc0d635b23fd7b08f9fa11f6d414aeb860bd7681afb8bd13111f162",
+      "size": 24708
     }
   },
   "msfs_module": {
