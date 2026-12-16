@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.12.16-0236-windows",
-  "commit": "d8d5d93",
-  "published": "2026-12-16T02:36:55+00:00",
-  "notes": "release: MSFS module 0.3.3",
+  "release": "v2026.12.16-0336-windows",
+  "commit": "402b5dc",
+  "published": "2026-12-16T03:38:23+00:00",
+  "notes": "Docs: HID layout 2 (ADR-0011 amendment) and the MSFS module status",
   "installer": {
     "version": "1.2.16",
     "page": "https://github.com/Comando-Cockpit-Hardware/comando-releases"
   },
   "xplane_plugin": {
-    "version": "0.5.1",
+    "version": "0.5.2",
     "windows": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.14-2347/comando-xplane-plugin-0.5.1-windows.zip",
-      "sha256": "f870a0f28bbd1eb84c71b76f6a6acd878e77ccd508f0d8c67e30f5115d6d4bfd",
-      "size": 27630
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.16-0336-windows/comando-xplane-plugin-0.5.2-windows.zip",
+      "sha256": "43ffeac6a68289f04384e8a4c5c9a6cff07d5b5831ecc2fa75e083e544c2653e",
+      "size": 27680
     },
     "macos": {
       "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.14-2347/comando-xplane-plugin-0.5.1-macos.zip",
@@ -23,34 +23,34 @@
     }
   },
   "msfs_module": {
-    "version": "0.3.3",
+    "version": "0.3.4",
     "windows": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.16-0236-windows/comando-msfs-module-0.3.3.zip",
-      "sha256": "6dd3a8ff83e9f78daec6dd32052863abc0eb11fde7de8c7bab85c74fd6e36b79",
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.16-0336-windows/comando-msfs-module-0.3.4.zip",
+      "sha256": "fed89f85d0c1533cfd5f0c2c5b67ddc882383a6965cc3f578307ef8b1d077850",
       "size": 18662
     }
   },
   "msfs2024_module": {
-    "version": "0.3.3",
+    "version": "0.3.4",
     "windows": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.16-0236-windows/comando-msfs-2024-module-0.3.3.zip",
-      "sha256": "135d2eb2b5a939ebeecb92fb2284c33423fe8ea08a4bc364a8b9d197eda00f6a",
-      "size": 20030
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.16-0336-windows/comando-msfs-2024-module-0.3.4.zip",
+      "sha256": "9999811a42b3303e1ddba2a559c17bf2c461ffffa0d544319f5b1ef64b339e8d",
+      "size": 19444
     }
   },
   "products": {
     "g1000-autopilot": {
       "firmware": {
-        "version": "1.12",
-        "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.11.15-0717/g1000-autopilot-firmware-1.12.uf2",
-        "sha256": "aac2ad990ab25138877362ca03a2d054db4cc58780a7858ff2db29129cd24629",
-        "size": 41984
+        "version": "1.13",
+        "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.16-0336-windows/g1000-autopilot-firmware-1.13.uf2",
+        "sha256": "405f00b3ffbdb4509976ca7e5243f1dd323d41f16402c5b63de9d3c3d2ed34e7",
+        "size": 44032
       },
       "xplane_joy": {
-        "version": "5",
-        "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.11.10-1152/g1000-autopilot-profile-5.joy",
-        "sha256": "8669731b878855d9fa34db41070a98dd9455fcf0fcdab4ecfef45f98655227f2",
-        "size": 3240
+        "version": "6",
+        "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.16-0336-windows/g1000-autopilot-profile-6.joy",
+        "sha256": "ac5ca01553dd37780855348227f1b78df0fc9ef5e0d7ee920329ff013457ecdb",
+        "size": 3508
       },
       "msfs_profile": {
         "version": "0.4.2",

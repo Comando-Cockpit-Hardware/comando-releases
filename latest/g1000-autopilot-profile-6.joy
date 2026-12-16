@@ -17,7 +17,7 @@ JOY
 #
 # Profile version, read by the installer to tell an installed copy is out
 # of date - bump it whenever this file changes:
-# comando-version: 5
+# comando-version: 6
 
 OS: Windows
 OS: Linux
@@ -71,12 +71,16 @@ Button 19: sim/none/none
 Button 20: sim/none/none
 Button 21: sim/none/none
 
-# --- Buttons 22-38: turn counters (nothing to bind) ---
-# Button 22 is held permanently ("counters present"); buttons 23-30 (HDG)
-# and 31-38 (ALT) are each knob's 8-bit turn counter. The plugin reads them
-# every frame to move the bug (firmware 1.4+, plugin 0.4.0+); they are left
-# unbound on purpose, since a counter bit toggles as the knob turns and
-# would fire any command assigned to it.
+# --- Buttons 22-58: turn counters and MSFS step buttons (nothing to bind) ---
+# Firmware 1.13+ (HID layout 2): buttons 32-38 (HDG) and 51-57 (ALT) are
+# each knob's 7-bit turn counter and button 58 is held permanently
+# ("counters present"); 23-30 and 39-50 are the MSFS 2024 / 2020 step
+# buttons, 22 and 31 unused. Up to firmware 1.12 (layout 1): 22 held,
+# 23-30 / 31-38 the 8-bit counters, 39-50 the MSFS step buttons. The plugin
+# reads the counters every frame to move the bug (layout 1 from plugin
+# 0.4.0, layout 2 from 0.5.2); all of these are left unbound on purpose,
+# since they toggle as the knob turns and would fire any command assigned
+# to them.
 
 # --- Panel image (optional, deferred until a product photo exists) ---
 # Uncomment with a PNG next to this file and each button's pixel position:
