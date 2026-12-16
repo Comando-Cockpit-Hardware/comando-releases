@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.12.16-0153-macos",
+  "release": "v2026.12.16-0158-windows",
   "commit": "69f482c",
-  "published": "2026-12-16T01:53:31+00:00",
+  "published": "2026-12-16T01:58:09+00:00",
   "notes": "release: sign the manifest with the signing key, not the MSFS module's manifest key",
   "installer": {
     "version": "1.2.16",
@@ -23,14 +23,21 @@
     }
   },
   "msfs_module": {
-    "version": "0.3.1",
+    "version": "0.3.2",
     "windows": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.11.10-1152/comando-msfs-module-0.3.1.zip",
-      "sha256": "58abe435610e6f29a53649570d7907f65fb82f46e4e684abf4e71879bbe6ac3d",
-      "size": 18662
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.16-0158-windows/comando-msfs-module-0.3.2.zip",
+      "sha256": "02c5be8645242540b477a3bd4f2b5019c231e1c8a774d72c968325b92969e7c3",
+      "size": 18661
     }
   },
-  "msfs2024_module": {},
+  "msfs2024_module": {
+    "version": "0.3.2",
+    "windows": {
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.16-0158-windows/comando-msfs-2024-module-0.3.2.zip",
+      "sha256": "ea16deeea5542e37a035ccea6977a91e8ce69cd1b5315f5025d7002f49560f3e",
+      "size": 19421
+    }
+  },
   "products": {
     "g1000-autopilot": {
       "firmware": {
