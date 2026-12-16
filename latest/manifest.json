@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.12.16-0158-windows",
-  "commit": "69f482c",
-  "published": "2026-12-16T01:58:09+00:00",
-  "notes": "release: sign the manifest with the signing key, not the MSFS module's manifest key",
+  "release": "v2026.12.16-0236-windows",
+  "commit": "d8d5d93",
+  "published": "2026-12-16T02:36:55+00:00",
+  "notes": "release: MSFS module 0.3.3",
   "installer": {
     "version": "1.2.16",
     "page": "https://github.com/Comando-Cockpit-Hardware/comando-releases"
@@ -23,19 +23,19 @@
     }
   },
   "msfs_module": {
-    "version": "0.3.2",
+    "version": "0.3.3",
     "windows": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.16-0158-windows/comando-msfs-module-0.3.2.zip",
-      "sha256": "02c5be8645242540b477a3bd4f2b5019c231e1c8a774d72c968325b92969e7c3",
-      "size": 18661
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.16-0236-windows/comando-msfs-module-0.3.3.zip",
+      "sha256": "6dd3a8ff83e9f78daec6dd32052863abc0eb11fde7de8c7bab85c74fd6e36b79",
+      "size": 18662
     }
   },
   "msfs2024_module": {
-    "version": "0.3.2",
+    "version": "0.3.3",
     "windows": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.16-0158-windows/comando-msfs-2024-module-0.3.2.zip",
-      "sha256": "ea16deeea5542e37a035ccea6977a91e8ce69cd1b5315f5025d7002f49560f3e",
-      "size": 19421
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.16-0236-windows/comando-msfs-2024-module-0.3.3.zip",
+      "sha256": "135d2eb2b5a939ebeecb92fb2284c33423fe8ea08a4bc364a8b9d197eda00f6a",
+      "size": 20030
     }
   },
   "products": {
