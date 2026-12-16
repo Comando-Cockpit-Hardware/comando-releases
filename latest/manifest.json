@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.12.15-0026-windows",
-  "commit": "e2c87cb",
-  "published": "2026-12-15T00:26:56+00:00",
-  "notes": "release: installer 1.2.15",
+  "release": "v2026.12.16-0153-macos",
+  "commit": "69f482c",
+  "published": "2026-12-16T01:53:31+00:00",
+  "notes": "release: sign the manifest with the signing key, not the MSFS module's manifest key",
   "installer": {
-    "version": "1.2.15",
+    "version": "1.2.16",
     "page": "https://github.com/Comando-Cockpit-Hardware/comando-releases"
   },
   "xplane_plugin": {
@@ -30,6 +30,7 @@
       "size": 18662
     }
   },
+  "msfs2024_module": {},
   "products": {
     "g1000-autopilot": {
       "firmware": {
