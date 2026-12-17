@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.12.16-0338-macos",
-  "commit": "402b5dc",
-  "published": "2026-12-16T03:39:01+00:00",
-  "notes": "Docs: HID layout 2 (ADR-0011 amendment) and the MSFS module status",
+  "release": "v2026.12.17-0031-windows",
+  "commit": "59a4b5d",
+  "published": "2026-12-17T00:33:29+00:00",
+  "notes": "Split MSFS 2024 step buttons into x1 and x10 queues (firmware 1.14, MSFS module 0.3.5)",
   "installer": {
     "version": "1.2.16",
     "page": "https://github.com/Comando-Cockpit-Hardware/comando-releases"
@@ -23,28 +23,28 @@
     }
   },
   "msfs_module": {
-    "version": "0.3.4",
+    "version": "0.3.5",
     "windows": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.16-0336-windows/comando-msfs-module-0.3.4.zip",
-      "sha256": "fed89f85d0c1533cfd5f0c2c5b67ddc882383a6965cc3f578307ef8b1d077850",
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.17-0031-windows/comando-msfs-module-0.3.5.zip",
+      "sha256": "ec97e30aab295725c58f0742df946756d3d46df6ba6f4ee4da734e2a5de68b8a",
       "size": 18662
     }
   },
   "msfs2024_module": {
-    "version": "0.3.4",
+    "version": "0.3.5",
     "windows": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.16-0336-windows/comando-msfs-2024-module-0.3.4.zip",
-      "sha256": "9999811a42b3303e1ddba2a559c17bf2c461ffffa0d544319f5b1ef64b339e8d",
-      "size": 19444
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.17-0031-windows/comando-msfs-2024-module-0.3.5.zip",
+      "sha256": "f0a42b8b897ff7b9475809b154a71bacbb608d5e6924e786aa8473758ea62003",
+      "size": 19441
     }
   },
   "products": {
     "g1000-autopilot": {
       "firmware": {
-        "version": "1.13",
-        "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.16-0336-windows/g1000-autopilot-firmware-1.13.uf2",
-        "sha256": "405f00b3ffbdb4509976ca7e5243f1dd323d41f16402c5b63de9d3c3d2ed34e7",
-        "size": 44032
+        "version": "1.14",
+        "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.17-0031-windows/g1000-autopilot-firmware-1.14.uf2",
+        "sha256": "c97429a94675e72cd2a1fbbd6c3083d9ace647d7ae86b7c998884cea68d1c7d6",
+        "size": 45568
       },
       "xplane_joy": {
         "version": "6",
