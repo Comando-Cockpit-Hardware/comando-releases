@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.12.17-0055-windows",
-  "commit": "7f163a5",
-  "published": "2026-12-17T00:56:34+00:00",
-  "notes": "MSFS 2024: read a 4-bit detent counter instead of step buttons (firmware 1.15, module 0.3.6)",
+  "release": "v2026.12.17-0120-windows",
+  "commit": "c00353b",
+  "published": "2026-12-17T01:20:28+00:00",
+  "notes": "Map NOSE UP/DN to the mode's own event on MSFS 2024 (module 0.3.7)",
   "installer": {
     "version": "1.2.16",
     "page": "https://github.com/Comando-Cockpit-Hardware/comando-releases"
@@ -23,19 +23,19 @@
     }
   },
   "msfs_module": {
-    "version": "0.3.6",
+    "version": "0.3.7",
     "windows": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.17-0055-windows/comando-msfs-module-0.3.6.zip",
-      "sha256": "c257441bc728a2b16395212b673aa2677126b1abc4118abcabdc2adf3e410ad1",
-      "size": 18720
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.17-0120-windows/comando-msfs-module-0.3.7.zip",
+      "sha256": "ea58fcb97ad050ffe20cee20975f8647b98749f4da2a6d156ba816d81e391950",
+      "size": 18718
     }
   },
   "msfs2024_module": {
-    "version": "0.3.6",
+    "version": "0.3.7",
     "windows": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.17-0055-windows/comando-msfs-2024-module-0.3.6.zip",
-      "sha256": "70db4636b27cc62a6816ce2b601bba7a49ae7798ebe41e9c56e9e4e183b5a742",
-      "size": 21134
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.17-0120-windows/comando-msfs-2024-module-0.3.7.zip",
+      "sha256": "34b3db6bfb6f609c4631c2a5ebba12457c4ee6e639b2400804552aaad5146936",
+      "size": 21799
     }
   },
   "products": {
