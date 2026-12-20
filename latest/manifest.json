@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.12.20-1852-macos",
+  "release": "v2026.12.20-1857-windows",
   "commit": "58083a0",
-  "published": "2026-12-20T18:52:05+00:00",
+  "published": "2026-12-20T18:57:05+00:00",
   "notes": "Installer 1.2.18 opens the drivers page for updates and requires MSFS to be closed before setup",
   "installer": {
     "version": "1.2.18",
