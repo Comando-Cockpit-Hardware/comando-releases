@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.12.17-0120-windows",
-  "commit": "c00353b",
-  "published": "2026-12-17T01:20:28+00:00",
-  "notes": "Map NOSE UP/DN to the mode's own event on MSFS 2024 (module 0.3.7)",
+  "release": "v2026.12.20-1800-macos",
+  "commit": "c790c1e",
+  "published": "2026-12-20T18:00:39+00:00",
+  "notes": "release: installer 1.2.17",
   "installer": {
-    "version": "1.2.16",
+    "version": "1.2.17",
     "page": "https://github.com/Comando-Cockpit-Hardware/comando-releases"
   },
   "xplane_plugin": {
