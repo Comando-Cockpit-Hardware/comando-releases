@@ -2,7 +2,7 @@ I
 1100 version
 JOY
 
-# Auto-bind profile for the g1000-autopilot panel (Tier 1 HID, ADR-0003).
+# Auto-bind profile for the comando-ap1 panel (Tier 1 HID, ADR-0003).
 # Dropped into X-Plane's "Resources/joystick configs/" folder, this makes
 # X-Plane recognize the panel by USB ID and pre-assign every button to a
 # default autopilot command, so the customer never binds anything by hand.
@@ -12,7 +12,7 @@ JOY
 # own lines (never after a command), and unused buttons are sim/none/none.
 #
 # Button numbers are 0-based = the firmware's HID bit order
-# (firmware/products/g1000-autopilot/product_config.h: ap_button_id_t +
+# (firmware/products/comando-ap1/product_config.h: ap_button_id_t +
 # AP_HID_BIT_*); joy.cpl shows the same buttons 1-based.
 #
 # Profile version, read by the installer to tell an installed copy is out
@@ -85,5 +85,5 @@ Button 21: sim/none/none
 # --- Panel image (optional, deferred until a product photo exists) ---
 # Uncomment with a PNG next to this file and each button's pixel position:
 # View: Face
-# Image: g1000-autopilot.png
+# Image: comando-ap1.png
 # Button 0 (AP): <x> <y>

@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.12.20-1857-windows",
-  "commit": "58083a0",
-  "published": "2026-12-20T18:57:05+00:00",
-  "notes": "Installer 1.2.18 opens the drivers page for updates and requires MSFS to be closed before setup",
+  "release": "v2026.12.20-1829",
+  "commit": "a1d3307",
+  "published": "2026-12-20T21:29:59+00:00",
+  "notes": "Renamed the G1000 autopilot panel to Comando AP1.",
   "installer": {
     "version": "1.2.18",
     "page": "https://comandoch.com.br/drivers"
@@ -39,24 +39,24 @@
     }
   },
   "products": {
-    "g1000-autopilot": {
+    "comando-ap1": {
       "firmware": {
         "version": "1.15",
-        "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.17-0055-windows/g1000-autopilot-firmware-1.15.uf2",
-        "sha256": "846d4653281d60e26b24dad2a6e8ec46a8b43bba0b329ed82d4add1611c2b28d",
+        "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.20-1829/comando-ap1-firmware-1.15.uf2",
+        "sha256": "eb66b829b520025bcc4e36e6f27daf6a63eababbfbfcb8b42d5114ea68e96955",
         "size": 42496
       },
       "xplane_joy": {
         "version": "6",
-        "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.16-0336-windows/g1000-autopilot-profile-6.joy",
-        "sha256": "ac5ca01553dd37780855348227f1b78df0fc9ef5e0d7ee920329ff013457ecdb",
-        "size": 3508
+        "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.20-1829/comando-ap1-profile-6.joy",
+        "sha256": "8d91dc1b1445a399ae23f63e547ec38141daa558ae0ab7d050a7f720d8019798",
+        "size": 3585
       },
       "msfs_profile": {
         "version": "0.4.2",
-        "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.11.15-0538/g1000-autopilot-msfs-profile-0.4.2.zip",
-        "sha256": "74f3ed905f57f8e5d270897fc7485bf10f3de43099972dcd7c79dea45603e457",
-        "size": 1384
+        "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.20-1829/comando-ap1-msfs-profile-0.4.2.zip",
+        "sha256": "04d6bdd9691f920b7f2bf210f8bd08e0fb5b54dbdb21180210e8588c9e9b7d2a",
+        "size": 1348
       }
     }
   }
