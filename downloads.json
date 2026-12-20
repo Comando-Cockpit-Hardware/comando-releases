@@ -1,12 +1,12 @@
 {
-  "macos": {
-    "version": "1.2.18",
-    "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/raw/main/Comando-Installer-1.2.18-macOS.dmg",
-    "size": 22481307
-  },
   "windows": {
     "version": "1.2.18",
     "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/raw/main/Comando-Installer-1.2.18-Windows.exe",
     "size": 12372164
+  },
+  "macos": {
+    "version": "1.2.20",
+    "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/raw/main/Comando-Installer-1.2.20-macOS.dmg",
+    "size": 22480376
   }
 }

@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.12.20-1829",
-  "commit": "a1d3307",
-  "published": "2026-12-20T21:29:59+00:00",
-  "notes": "Renamed the G1000 autopilot panel to Comando AP1.",
+  "release": "v2026.12.20-2210-macos",
+  "commit": "0b78cca",
+  "published": "2026-12-20T22:10:51+00:00",
+  "notes": "test(installer): use comando-ap1 product id in MSFS running tests",
   "installer": {
-    "version": "1.2.18",
+    "version": "1.2.20",
     "page": "https://comandoch.com.br/drivers"
   },
   "xplane_plugin": {
