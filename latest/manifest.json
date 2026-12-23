@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.12.23-1316",
-  "commit": "80ff22f",
-  "published": "2026-12-23T16:18:32+00:00",
-  "notes": "X-Plane plugin 0.5.4: the AP, FD and VNAV buttons now also update the cockpit lights and switches on the stock Boeing 737-800.",
+  "release": "v2026.12.23-1337",
+  "commit": "3528733",
+  "published": "2026-12-23T16:50:05+00:00",
+  "notes": "X-Plane plugin 0.5.6: fixes the stock Boeing 737-800 profile (AP, F/D and VNAV buttons) and the autopilot disengage on X-Plane 11.",
   "installer": {
     "version": "1.2.20",
     "page": "https://comandoch.com.br/drivers"
   },
   "xplane_plugin": {
-    "version": "0.5.4",
+    "version": "0.5.6",
     "windows": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.23-1316/comando-xplane-plugin-0.5.4-windows.zip",
-      "sha256": "1fa2ed7d0e1824de8824b24563c830919586469bf3b8bdf0d079b40197d3477f",
-      "size": 30705
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.23-1337/comando-xplane-plugin-0.5.6-windows.zip",
+      "sha256": "1c58aeaad96bf4e420202962aa836c288aa3b7baefd4991baace8e5886bd6eb9",
+      "size": 30738
     },
     "macos": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.23-1316/comando-xplane-plugin-0.5.4-macos.zip",
-      "sha256": "aaf3c5eff4a37d2dafc2efc9a4679c459f29e45afb9204895b159426b54f5f0e",
-      "size": 28454
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.23-1337/comando-xplane-plugin-0.5.6-macos.zip",
+      "sha256": "cae2257ab9bd3c364208b0b571c41014f476dbc0bcfe8413e22595bc9797c9bb",
+      "size": 28344
     }
   },
   "msfs_module": {
