@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.12.23-1716-windows",
+  "release": "v2026.12.23-1717-macos",
   "commit": "d623df5",
-  "published": "2026-12-23T17:16:33+00:00",
+  "published": "2026-12-23T17:17:11+00:00",
   "notes": "release: X-Plane plugin 0.5.7",
   "installer": {
     "version": "1.2.20",
@@ -17,9 +17,9 @@
       "size": 29540
     },
     "macos": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.23-1337/comando-xplane-plugin-0.5.6-macos.zip",
-      "sha256": "cae2257ab9bd3c364208b0b571c41014f476dbc0bcfe8413e22595bc9797c9bb",
-      "size": 28344
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.23-1717-macos/comando-xplane-plugin-0.5.7-macos.zip",
+      "sha256": "e3b4c038e9e3c143f1383e6427109ea549349d62e1b95b15fc220f02e5493759",
+      "size": 28326
     }
   },
   "msfs_module": {
