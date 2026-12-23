@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.12.20-2216-windows",
-  "commit": "0b78cca",
-  "published": "2026-12-20T22:16:55+00:00",
-  "notes": "test(installer): use comando-ap1 product id in MSFS running tests",
+  "release": "v2026.12.23-1149",
+  "commit": "b1bd113",
+  "published": "2026-12-23T14:56:45+00:00",
+  "notes": "X-Plane plugin 0.5.3: the AP button now engages and disengages by autopilot state (737 CMD A), and FD / VNAV try several command names per aircraft.",
   "installer": {
     "version": "1.2.20",
     "page": "https://comandoch.com.br/drivers"
   },
   "xplane_plugin": {
-    "version": "0.5.2",
+    "version": "0.5.3",
     "windows": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.16-0336-windows/comando-xplane-plugin-0.5.2-windows.zip",
-      "sha256": "43ffeac6a68289f04384e8a4c5c9a6cff07d5b5831ecc2fa75e083e544c2653e",
-      "size": 27680
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.23-1149/comando-xplane-plugin-0.5.3-windows.zip",
+      "sha256": "2671e49cd16412ce83630ea6f979fd4f67cb18532599d1e8fbd5a7ecf01c296e",
+      "size": 30006
     },
     "macos": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.16-0338-macos/comando-xplane-plugin-0.5.2-macos.zip",
-      "sha256": "2912c8671fc0d635b23fd7b08f9fa11f6d414aeb860bd7681afb8bd13111f162",
-      "size": 24708
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.23-1149/comando-xplane-plugin-0.5.3-macos.zip",
+      "sha256": "e592f5466b48385fed8f33d094230a69ce40cb3750187dddfcc8980338ed15da",
+      "size": 27301
     }
   },
   "msfs_module": {
