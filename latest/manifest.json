@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.12.23-1813-macos",
-  "commit": "662ae89",
-  "published": "2026-12-23T18:13:28+00:00",
-  "notes": "release: X-Plane plugin 0.5.8",
+  "release": "v2026.12.23-1934-windows",
+  "commit": "68c4463",
+  "published": "2026-12-23T19:34:27+00:00",
+  "notes": "release: X-Plane plugin 0.5.9",
   "installer": {
     "version": "1.2.20",
     "page": "https://comandoch.com.br/drivers"
   },
   "xplane_plugin": {
-    "version": "0.5.8",
+    "version": "0.5.9",
     "windows": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.23-1812-windows/comando-xplane-plugin-0.5.8-windows.zip",
-      "sha256": "bfd2e1c202563445a2fbb73348a57386c191aafd5359f761700fe56793d42aca",
-      "size": 30024
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.23-1934-windows/comando-xplane-plugin-0.5.9-windows.zip",
+      "sha256": "ddccb60ee9eba52a7e3daf3ad81aa2410e5dd9b568cdfb72da00cf2777d8356e",
+      "size": 30048
     },
     "macos": {
       "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.23-1813-macos/comando-xplane-plugin-0.5.8-macos.zip",
