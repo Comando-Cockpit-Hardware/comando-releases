@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.12.23-1337",
-  "commit": "3528733",
-  "published": "2026-12-23T16:50:05+00:00",
-  "notes": "X-Plane plugin 0.5.6: fixes the stock Boeing 737-800 profile (AP, F/D and VNAV buttons) and the autopilot disengage on X-Plane 11.",
+  "release": "v2026.12.23-1716-windows",
+  "commit": "d623df5",
+  "published": "2026-12-23T17:16:33+00:00",
+  "notes": "release: X-Plane plugin 0.5.7",
   "installer": {
     "version": "1.2.20",
     "page": "https://comandoch.com.br/drivers"
   },
   "xplane_plugin": {
-    "version": "0.5.6",
+    "version": "0.5.7",
     "windows": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.23-1337/comando-xplane-plugin-0.5.6-windows.zip",
-      "sha256": "1c58aeaad96bf4e420202962aa836c288aa3b7baefd4991baace8e5886bd6eb9",
-      "size": 30738
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.23-1716-windows/comando-xplane-plugin-0.5.7-windows.zip",
+      "sha256": "e06c7c7822ad5d396c95152766346176baf6d72586e69644d9ad914bc419e5c1",
+      "size": 29540
     },
     "macos": {
       "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.23-1337/comando-xplane-plugin-0.5.6-macos.zip",
