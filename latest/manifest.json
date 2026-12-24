@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.12.24-0111-windows",
+  "release": "v2026.12.24-0112-macos",
   "commit": "1649cc4",
-  "published": "2026-12-24T01:11:51+00:00",
+  "published": "2026-12-24T01:12:27+00:00",
   "notes": "Fix Laminar A330 controls and release X-Plane plugin 0.5.10",
   "installer": {
     "version": "1.2.20",
@@ -17,9 +17,9 @@
       "size": 30342
     },
     "macos": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.23-1935-macos/comando-xplane-plugin-0.5.9-macos.zip",
-      "sha256": "6e71d9d32cdedfbbcb4128457b62237ae46e9bca63d619c5e37f2ac61cdf382c",
-      "size": 29502
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.24-0112-macos/comando-xplane-plugin-0.5.10-macos.zip",
+      "sha256": "be0a50af696560122b93647724ac216fa849a5ccbfd2df54991b780b3f94138b",
+      "size": 30358
     }
   },
   "msfs_module": {
