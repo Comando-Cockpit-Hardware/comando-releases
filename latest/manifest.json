@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.12.24-0241-windows",
-  "commit": "1f99135",
-  "published": "2026-12-24T02:41:35+00:00",
-  "notes": "Fix MSFS nose controls and add hold repeat",
+  "release": "v2026.12.24-0250-windows",
+  "commit": "a6d652a",
+  "published": "2026-12-24T02:50:13+00:00",
+  "notes": "Bump MSFS module to 0.3.10",
   "installer": {
     "version": "1.2.20",
     "page": "https://comandoch.com.br/drivers"
@@ -23,19 +23,19 @@
     }
   },
   "msfs_module": {
-    "version": "0.3.9",
+    "version": "0.3.10",
     "windows": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.24-0241-windows/comando-msfs-module-0.3.9.zip",
-      "sha256": "f0d9dc0e4ce65542c2e99f5e297fedeb2be351bcc51de9099ef14cf72dad9acb",
-      "size": 20692
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.24-0250-windows/comando-msfs-module-0.3.10.zip",
+      "sha256": "a7bbaf759edc4dff4753cab310e8a11a5d70475c2573f1539aa09319c1e46d55",
+      "size": 20696
     }
   },
   "msfs2024_module": {
-    "version": "0.3.9",
+    "version": "0.3.10",
     "windows": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.24-0241-windows/comando-msfs-2024-module-0.3.9.zip",
-      "sha256": "6b8298248f671dc38f6424bf7b0c73369dfbbc437195b4c1630935c149716615",
-      "size": 23128
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.24-0250-windows/comando-msfs-2024-module-0.3.10.zip",
+      "sha256": "1090e2c9ac185ca388ee4798490b085c40adaeb55b504112d274100b1e169616",
+      "size": 23132
     }
   },
   "products": {
