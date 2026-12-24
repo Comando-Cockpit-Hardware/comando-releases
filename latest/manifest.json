@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.12.24-0143-macos",
-  "commit": "67fbf28",
-  "published": "2026-12-24T01:43:51+00:00",
-  "notes": "Release X-Plane plugin 0.5.11 with A330 HDG and FD fixes",
+  "release": "v2026.12.24-0241-windows",
+  "commit": "1f99135",
+  "published": "2026-12-24T02:41:35+00:00",
+  "notes": "Fix MSFS nose controls and add hold repeat",
   "installer": {
     "version": "1.2.20",
     "page": "https://comandoch.com.br/drivers"
@@ -23,19 +23,19 @@
     }
   },
   "msfs_module": {
-    "version": "0.3.7",
+    "version": "0.3.9",
     "windows": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.17-0120-windows/comando-msfs-module-0.3.7.zip",
-      "sha256": "ea58fcb97ad050ffe20cee20975f8647b98749f4da2a6d156ba816d81e391950",
-      "size": 18718
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.24-0241-windows/comando-msfs-module-0.3.9.zip",
+      "sha256": "f0d9dc0e4ce65542c2e99f5e297fedeb2be351bcc51de9099ef14cf72dad9acb",
+      "size": 20692
     }
   },
   "msfs2024_module": {
-    "version": "0.3.7",
+    "version": "0.3.9",
     "windows": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.17-0120-windows/comando-msfs-2024-module-0.3.7.zip",
-      "sha256": "34b3db6bfb6f609c4631c2a5ebba12457c4ee6e639b2400804552aaad5146936",
-      "size": 21799
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.24-0241-windows/comando-msfs-2024-module-0.3.9.zip",
+      "sha256": "6b8298248f671dc38f6424bf7b0c73369dfbbc437195b4c1630935c149716615",
+      "size": 23128
     }
   },
   "products": {
