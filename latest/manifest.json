@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.12.24-0142-windows",
+  "release": "v2026.12.24-0143-macos",
   "commit": "67fbf28",
-  "published": "2026-12-24T01:43:04+00:00",
+  "published": "2026-12-24T01:43:51+00:00",
   "notes": "Release X-Plane plugin 0.5.11 with A330 HDG and FD fixes",
   "installer": {
     "version": "1.2.20",
@@ -17,9 +17,9 @@
       "size": 30721
     },
     "macos": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.24-0112-macos/comando-xplane-plugin-0.5.10-macos.zip",
-      "sha256": "be0a50af696560122b93647724ac216fa849a5ccbfd2df54991b780b3f94138b",
-      "size": 30358
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.24-0143-macos/comando-xplane-plugin-0.5.11-macos.zip",
+      "sha256": "aac5b3a9554694179de5adc4d9fdef50e3ca59a9a5abdf43c9c62ed261d910bc",
+      "size": 30936
     }
   },
   "msfs_module": {
