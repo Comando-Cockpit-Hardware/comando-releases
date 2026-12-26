@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.12.24-0250-windows",
-  "commit": "a6d652a",
-  "published": "2026-12-24T02:50:13+00:00",
-  "notes": "Bump MSFS module to 0.3.10",
+  "release": "v2026.12.26-2104-windows",
+  "commit": "1bec771",
+  "published": "2026-12-26T21:05:06+00:00",
+  "notes": "fix(msfs): sync selected altitude on ALT push",
   "installer": {
     "version": "1.2.20",
     "page": "https://comandoch.com.br/drivers"
@@ -23,19 +23,19 @@
     }
   },
   "msfs_module": {
-    "version": "0.3.10",
+    "version": "0.3.11",
     "windows": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.24-0250-windows/comando-msfs-module-0.3.10.zip",
-      "sha256": "a7bbaf759edc4dff4753cab310e8a11a5d70475c2573f1539aa09319c1e46d55",
-      "size": 20696
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.26-2104-windows/comando-msfs-module-0.3.11.zip",
+      "sha256": "3a32d9cd78cc22fcb5658ed9d5756ce350522234eb8e19337fc4082f906fefc8",
+      "size": 20798
     }
   },
   "msfs2024_module": {
-    "version": "0.3.10",
+    "version": "0.3.11",
     "windows": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.24-0250-windows/comando-msfs-2024-module-0.3.10.zip",
-      "sha256": "1090e2c9ac185ca388ee4798490b085c40adaeb55b504112d274100b1e169616",
-      "size": 23132
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.26-2104-windows/comando-msfs-2024-module-0.3.11.zip",
+      "sha256": "036ddeb50b20fc9d620224067a3ba6798b41f607b161ee8fa2e27b5fc11aff30",
+      "size": 23230
     }
   },
   "products": {
