@@ -1,41 +1,41 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": "v2026.12.26-2104-windows",
-  "commit": "1bec771",
-  "published": "2026-12-26T21:05:06+00:00",
-  "notes": "fix(msfs): sync selected altitude on ALT push",
+  "release": "v2026.12.26-1926",
+  "commit": "a8499e3",
+  "published": "2026-12-26T22:27:58+00:00",
+  "notes": "Publish AP1 autopilot mode fixes and MSFS module updates",
   "installer": {
     "version": "1.2.20",
     "page": "https://comandoch.com.br/drivers"
   },
   "xplane_plugin": {
-    "version": "0.5.11",
+    "version": "0.5.12",
     "windows": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.24-0142-windows/comando-xplane-plugin-0.5.11-windows.zip",
-      "sha256": "5284b3995a05c31f43f32a54a4e685aa31825c78b87fdf4946dad0a0ef7c66b2",
-      "size": 30721
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.26-1926/comando-xplane-plugin-0.5.12-windows.zip",
+      "sha256": "d8dfdd013cc73a75aeae255ac048ef0c93edb8ca96e4dfc2ad2de9f2b14db6de",
+      "size": 31999
     },
     "macos": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.24-0143-macos/comando-xplane-plugin-0.5.11-macos.zip",
-      "sha256": "aac5b3a9554694179de5adc4d9fdef50e3ca59a9a5abdf43c9c62ed261d910bc",
-      "size": 30936
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.26-1926/comando-xplane-plugin-0.5.12-macos.zip",
+      "sha256": "41c2f3f1375bed64596dbbb0d26c3fedab3fbf7a444dab3fbeae0c2211b09497",
+      "size": 32109
     }
   },
   "msfs_module": {
-    "version": "0.3.11",
+    "version": "0.3.12",
     "windows": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.26-2104-windows/comando-msfs-module-0.3.11.zip",
-      "sha256": "3a32d9cd78cc22fcb5658ed9d5756ce350522234eb8e19337fc4082f906fefc8",
-      "size": 20798
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.26-1926/comando-msfs-module-0.3.12.zip",
+      "sha256": "fc9481606dfa82cbad174adff965ab1e9b5dd003215dac18f5298f244607e51f",
+      "size": 23317
     }
   },
   "msfs2024_module": {
-    "version": "0.3.11",
+    "version": "0.3.12",
     "windows": {
-      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.26-2104-windows/comando-msfs-2024-module-0.3.11.zip",
-      "sha256": "036ddeb50b20fc9d620224067a3ba6798b41f607b161ee8fa2e27b5fc11aff30",
-      "size": 23230
+      "url": "https://github.com/Comando-Cockpit-Hardware/comando-releases/releases/download/v2026.12.26-1926/comando-msfs-2024-module-0.3.12.zip",
+      "sha256": "22cba99967731b149585c8b905b0191e0415d9eda92ab7dddb6ff85849e798c0",
+      "size": 25865
     }
   },
   "products": {
